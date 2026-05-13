@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FAFAFA</color>
+    <color name="error">#B00020</color>
+    <color name="night_background">#121212</color>
+    <color name="night_on_background">#E0E0E0</color>
+    <color name="night_surface">#1E1E1E</color>
+    <color name="on_background">#1A1A1A</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#000000</color>
+    <color name="on_surface">#1A1A1A</color>
+    <color name="primary">#1A1A1A</color>
+    <color name="primary_variant">#000000</color>
+    <color name="secondary">#D4AF37</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_secondary">#757575</color>
+    <string name="about_us_desc">Version 1.0.0\n\nDeveloped to empower the rural master artisans of Shivarapatna. Our goal is to provide a digital footprint for traditional stone carvers, helping them showcase their "Make in India" masterpieces to a global audience.</string>
+    <string name="about_us_title">Shilpa-Kala Showcase</string>
+    <string name="app_name">Shilpa-Kala Showcase</string>
+    <string name="artist">Artist: %s</string>
+    <string name="contact_info">Contact Us:\nEmail: contact@shilpakala.in\nPhone: +91 800 000 0000</string>
+    <string name="enquire_whatsapp">Enquire via WhatsApp</string>
+    <string name="heritage">Heritage</string>
+    <string name="heritage_desc">For centuries, the artisans of Shivarapatna have been transforming blocks of stone into breathtaking expressions of devotion, following the ancient Shilpa Shastras.\n\nToday, we connect this ancient mastery with the modern world, empowering these traditional carvers with a digital footprint.\n\nThe Hoysala carving style is characterized by intricate details, smooth finishes, and dynamic poses. Through this gallery, we aim to showcase their raw talent and bring their "Make in India" masterpieces to a global audience.</string>
+    <string name="heritage_title">The Legacy of Shivarapatna</string>
+    <string name="info">About Us</string>
+    <string name="portfolio">Portfolio</string>
+    <string name="work_in_progress">Work in Progress</string>
+    <style name="Base.Theme.ShilpaKalaShowcase" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+    </style>
+    <style name="Theme.ShilpaKalaShowcase" parent="Base.Theme.ShilpaKalaShowcase"/>
+</resources>

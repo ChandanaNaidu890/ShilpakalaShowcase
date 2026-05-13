@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Shilpa-Kala Showcase</string>
+    <string name="portfolio">Portfolio</string>
+    <string name="heritage">Heritage</string>
+    <string name="enquire_whatsapp">Enquire via WhatsApp</string>
+    <string name="work_in_progress">Work in Progress</string>
+    <string name="artist">Artist: %s</string>
+    <string name="heritage_title">The Legacy of Shivarapatna</string>
+    <string name="heritage_desc">For centuries, the artisans of Shivarapatna have been transforming blocks of stone into breathtaking expressions of devotion, following the ancient Shilpa Shastras.\n\nToday, we connect this ancient mastery with the modern world, empowering these traditional carvers with a digital footprint.\n\nThe Hoysala carving style is characterized by intricate details, smooth finishes, and dynamic poses. Through this gallery, we aim to showcase their raw talent and bring their "Make in India" masterpieces to a global audience.</string>
+    <string name="info">About Us</string>
+    <string name="about_us_title">Shilpa-Kala Showcase</string>
+    <string name="about_us_desc">Version 1.0.0\n\nDeveloped to empower the rural master artisans of Shivarapatna. Our goal is to provide a digital footprint for traditional stone carvers, helping them showcase their "Make in India" masterpieces to a global audience.</string>
+    <string name="contact_info">Contact Us:\nEmail: contact@shilpakala.in\nPhone: +91 800 000 0000</string>
+</resources>

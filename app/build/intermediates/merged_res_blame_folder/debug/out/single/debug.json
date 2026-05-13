@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.shilpakala.showcase.app-merged_res-33:/layout_item_sculpture.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-35:/layout/item_sculpture.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-merged_res-33:/layout_activity_login.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-35:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-merged_res-33:/drawable_sculpture_5.png.flat",
+        "source": "com.shilpakala.showcase.app-main-35:/drawable/sculpture_5.png"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-merged_res-33:/layout_activity_detail.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-35:/layout/activity_detail.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-merged_res-33:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-35:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-merged_res-33:/layout_item_timeline.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-35:/layout/item_timeline.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-merged_res-33:/drawable_timeline_dot.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-35:/drawable/timeline_dot.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-merged_res-33:/drawable_sculpture_3.png.flat",
+        "source": "com.shilpakala.showcase.app-main-35:/drawable/sculpture_3.png"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-merged_res-33:/drawable_sculpture_4.png.flat",
+        "source": "com.shilpakala.showcase.app-main-35:/drawable/sculpture_4.png"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-merged_res-33:/layout_activity_splash.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-35:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-merged_res-33:/xml_data_extraction_rules.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-35:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-merged_res-33:/layout_activity_main.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-merged_res-33:/drawable_sculpture_2.png.flat",
+        "source": "com.shilpakala.showcase.app-main-35:/drawable/sculpture_2.png"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-merged_res-33:/xml_backup_rules.xml.flat",
+        "source": "com.shilpakala.showcase.app-main-35:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.shilpakala.showcase.app-merged_res-33:/drawable_sculpture_1.png.flat",
+        "source": "com.shilpakala.showcase.app-main-35:/drawable/sculpture_1.png"
+    }
+]

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Minimalist dark/light theme for premium art gallery feel -->
+    <color name="primary">#1A1A1A</color>
+    <color name="primary_variant">#000000</color>
+    <color name="secondary">#D4AF37</color> <!-- Gold accent -->
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="error">#B00020</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#000000</color>
+    <color name="on_background">#1A1A1A</color>
+    <color name="on_surface">#1A1A1A</color>
+    <color name="text_secondary">#757575</color>
+    
+    <!-- Night Mode Colors -->
+    <color name="night_background">#121212</color>
+    <color name="night_surface">#1E1E1E</color>
+    <color name="night_on_background">#E0E0E0</color>
+</resources>
